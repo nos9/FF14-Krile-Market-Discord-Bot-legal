@@ -33,4 +33,4 @@ These terms may be updated at any time. Updates will be posted on this page with
 
 ## 8. Contact
 If you have questions about these Terms, please contact the developer through the official Discord server:
-https://discord.gg/qfZ9kkeWAp
+[https://discord.gg/qfZ9kkeWAp](https://discord.gg/qfZ9kkeWAp)

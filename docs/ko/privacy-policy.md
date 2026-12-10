@@ -47,4 +47,4 @@
 
 ## 7. 문의
 문의나 정보 삭제 요청은 공식 디스코드 서버를 통해 개발자에게 연락해 주세요.
-https://discord.gg/qfZ9kkeWAp
+[https://discord.gg/qfZ9kkeWAp](https://discord.gg/qfZ9kkeWAp)
