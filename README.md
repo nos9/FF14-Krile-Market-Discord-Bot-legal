@@ -18,6 +18,15 @@ used in more than 100 servers.
 - **Privacy Policy**  
   https://nos9.github.io/FF14-Krile-Market-Discord-Bot-legal/privacy-policy
 
+- **이용약관 (한국어)**  
+  https://nos9.github.io/FF14-Krile-Market-Discord-Bot-legal/ko/terms-of-service
+
+- **개인정보처리방침 (한국어)**  
+  https://nos9.github.io/FF14-Krile-Market-Discord-Bot-legal/ko/privacy-policy
+
+- **Third-Party Notices** (including the Teamcraft MIT License)  
+  https://nos9.github.io/FF14-Krile-Market-Discord-Bot-legal/third-party-notices
+
 ---
 
 ## 🌐 Website
@@ -41,11 +50,13 @@ This repository exists solely to host public legal documentation.
 ## 📬 Contact
 
 For questions regarding these documents or data privacy,  
-please contact the developer via Discord.
+please contact the developer through the official Discord server:
+
+https://discord.gg/qfZ9kkeWAp
 
 ---
 
-_Last updated: 2025-12-17_
+_Last updated: 2026-12-10_
 
 ---
 
@@ -67,9 +78,12 @@ No game client modification, automation, or direct data extraction is performed.
 ## 📚 Data Sources & Credits
 
 - Market data is provided via the **Universalis API**
-- Game data is provided via **XIVAPI**
+  (player-uploaded data; may differ from in-game prices)
+- Item icons are provided via **XIVAPI (v2)**
 - **Korean item name data is derived from the Teamcraft open-source project
-  (licensed under the MIT License)**
+  (licensed under the MIT License)**  
+  https://github.com/ffxiv-teamcraft/ffxiv-teamcraft
 
 These resources are used in accordance with their respective licenses
-and are publicly available.
+and are publicly available. The full license notices are listed in
+[Third-Party Notices](docs/third-party-notices.md).
