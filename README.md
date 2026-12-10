@@ -41,11 +41,13 @@ This repository exists solely to host public legal documentation.
 ## 📬 Contact
 
 For questions regarding these documents or data privacy,  
-please contact the developer via Discord.
+please contact the developer through the official Discord server:
+
+https://discord.gg/qfZ9kkeWAp
 
 ---
 
-_Last updated: 2025-12-17_
+_Last updated: 2026-12-10_
 
 ---
 
@@ -67,9 +69,11 @@ No game client modification, automation, or direct data extraction is performed.
 ## 📚 Data Sources & Credits
 
 - Market data is provided via the **Universalis API**
-- Game data is provided via **XIVAPI**
+  (player-uploaded data; may differ from in-game prices)
+- Item icons are provided via **XIVAPI (v2)**
 - **Korean item name data is derived from the Teamcraft open-source project
-  (licensed under the MIT License)**
+  (licensed under the MIT License)**  
+  https://github.com/ffxiv-teamcraft/ffxiv-teamcraft
 
 These resources are used in accordance with their respective licenses
 and are publicly available.
