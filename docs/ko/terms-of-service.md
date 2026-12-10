@@ -33,4 +33,4 @@
 
 ## 8. 문의
 이 약관에 대한 문의는 공식 디스코드 서버를 통해 개발자에게 연락해 주세요.
-https://discord.gg/qfZ9kkeWAp
+[https://discord.gg/qfZ9kkeWAp](https://discord.gg/qfZ9kkeWAp)

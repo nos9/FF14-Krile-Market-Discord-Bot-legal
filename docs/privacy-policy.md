@@ -47,4 +47,4 @@ This Privacy Policy may be updated at any time. Updates will be posted on this p
 
 ## 7. Contact
 For questions or data removal requests, please contact the developer through the official Discord server:
-https://discord.gg/qfZ9kkeWAp
+[https://discord.gg/qfZ9kkeWAp](https://discord.gg/qfZ9kkeWAp)

@@ -5,16 +5,16 @@ Last updated: 2026-12-10
 This page lists the third-party data and resources used by the Bot, and the license notices required by them.
 
 ## Universalis
-Market data is provided by the **Universalis API** (https://universalis.app).
+Market data is provided by the **Universalis API** ([universalis.app](https://universalis.app)).
 Universalis data is uploaded by players and may differ from in-game prices.
 
 ## XIVAPI
-Item icons are provided by **XIVAPI (v2)** (https://v2.xivapi.com).
+Item icons are provided by **XIVAPI (v2)** ([v2.xivapi.com](https://v2.xivapi.com)).
 
 ## FFXIV Teamcraft
 Korean item name data (`ko-items.json`) is derived from the **FFXIV Teamcraft** open-source project.
 
-- Source: https://github.com/ffxiv-teamcraft/ffxiv-teamcraft
+- Source: [https://github.com/ffxiv-teamcraft/ffxiv-teamcraft](https://github.com/ffxiv-teamcraft/ffxiv-teamcraft)
 - License: MIT License
 
 ```
