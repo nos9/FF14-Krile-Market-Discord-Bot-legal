@@ -2,6 +2,8 @@
 
 Last updated: 2026-12-10
 
+> 한국어: [이용약관](./ko/terms-of-service)
+
 ## 1. Acceptance of Terms
 By using this Discord bot ("the Bot"), you agree to be bound by these Terms of Service.
 

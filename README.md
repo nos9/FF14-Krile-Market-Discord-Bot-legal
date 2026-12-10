@@ -18,6 +18,15 @@ used in more than 100 servers.
 - **Privacy Policy**  
   https://nos9.github.io/FF14-Krile-Market-Discord-Bot-legal/privacy-policy
 
+- **이용약관 (한국어)**  
+  https://nos9.github.io/FF14-Krile-Market-Discord-Bot-legal/ko/terms-of-service
+
+- **개인정보처리방침 (한국어)**  
+  https://nos9.github.io/FF14-Krile-Market-Discord-Bot-legal/ko/privacy-policy
+
+- **Third-Party Notices** (including the Teamcraft MIT License)  
+  https://nos9.github.io/FF14-Krile-Market-Discord-Bot-legal/third-party-notices
+
 ---
 
 ## 🌐 Website
@@ -76,4 +85,5 @@ No game client modification, automation, or direct data extraction is performed.
   https://github.com/ffxiv-teamcraft/ffxiv-teamcraft
 
 These resources are used in accordance with their respective licenses
-and are publicly available.
+and are publicly available. The full license notices are listed in
+[Third-Party Notices](docs/third-party-notices.md).

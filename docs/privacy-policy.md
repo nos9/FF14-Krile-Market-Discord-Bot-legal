@@ -2,6 +2,8 @@
 
 Last updated: 2026-12-10
 
+> 한국어: [개인정보처리방침](./ko/privacy-policy)
+
 ## 1. Data We Process
 To operate Discord interactions (such as slash commands, autocomplete, and button components), the Bot may temporarily process data provided by Discord, including:
 - Discord user IDs
